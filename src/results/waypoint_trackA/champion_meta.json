@@ -1,0 +1,13 @@
+{
+  "force": 20,
+  "level": 2,
+  "batch": 242,
+  "waypoints_reached": 0,
+  "fitness": 2.1820221857283757,
+  "tier": "T0",
+  "elapsed_min": 0.7507515350977579,
+  "track_name": "trackA_motor_only",
+  "mask_note": "motor_cols_only(14,15,16)_best_of_quadruped_and_climber",
+  "sim_class": "AmpWiredSimulation",
+  "winning_template": "climber"
+}

@@ -1,0 +1,13 @@
+{
+  "force": 12,
+  "level": 0,
+  "batch": 7,
+  "waypoints_reached": 2,
+  "fitness": 215.0,
+  "tier": "T2",
+  "elapsed_min": 4.108705600102742,
+  "track_name": "trackC_chain_final",
+  "mask_note": "Track C chain FINAL: seeded from phase-1 champion",
+  "sim_class": "WaypointSimulation",
+  "template_name": "chain"
+}

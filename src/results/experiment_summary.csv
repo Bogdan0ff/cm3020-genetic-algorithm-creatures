@@ -1,0 +1,5 @@
+experiment_id,description,pop_size,num_generations,mutation_rate,gene_count,best_fitness_achieved,generation_of_best,elapsed_time_seconds
+exp_001,"Baseline: small pop, low mutation",5,10,0.1,3,5.001241016498469,0,3.932878017425537
+exp_002,"Medium pop, low mutation",10,10,0.1,3,5.005604372337548,4,6.283449172973633
+exp_003,"Small pop, high mutation",5,10,0.3,3,5.0123274408678045,7,4.904360771179199
+exp_004,"Small pop, more genes",5,10,0.1,5,4.999981760055484,2,5.573462009429932

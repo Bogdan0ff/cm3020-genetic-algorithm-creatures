@@ -1,0 +1,57 @@
+# Secrets and local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets*
+credentials*
+
+# Dependencies, environments, caches
+node_modules/
+.venv*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.dart_tool/
+build/
+Builds/
+
+# Databases and model artefacts
+*.db
+*.sqlite
+*.sqlite3
+*.sqbpro
+qdrant_storage/
+*.safetensors
+*.bin
+*.gguf
+
+# Media and archives
+*.mp4
+*.mov
+*.avi
+*.mp3
+*.wav
+*.zip
+
+# Assessment material and tooling notes (not part of the code)
+CLAUDE.md
+.claude/
+memory.md
+PLAN.md
+progress/
+qa-report.md
+
+# OS / editor
+.DS_Store
+.idea/
+*.iml
+
+# Scratch URDFs written by the simulators
+src/temp*.urdf
+src/viewer_*temp.urdf
+src/diag_*.urdf

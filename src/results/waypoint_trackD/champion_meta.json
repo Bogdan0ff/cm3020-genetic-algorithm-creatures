@@ -1,0 +1,12 @@
+{
+  "force": 20,
+  "level": 2,
+  "batch": 232,
+  "waypoints_reached": 0,
+  "fitness": 2.6444709757449254,
+  "tier": "T0",
+  "elapsed_min": 1.7717618544896443,
+  "track_name": "trackD_hybrid",
+  "mask_note": "Rows 0,4,5 (body/spine/tail) frozen; Rows 1,2,3 (legs) topology frozen (JPAR/RECUR/JTYPE/JAXIS), geometry+motor free (LEN/RAD/RPY/XYZ/WFORM/AMP/FREQ)",
+  "sim_class": "AmpWiredSimulation"
+}

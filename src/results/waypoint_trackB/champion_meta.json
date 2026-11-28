@@ -1,0 +1,12 @@
+{
+  "force": 12,
+  "level": 0,
+  "batch": 5,
+  "waypoints_reached": 2,
+  "fitness": 215.0,
+  "tier": "T2",
+  "elapsed_min": 5.758768784999847,
+  "track_name": "trackB_selective_rows",
+  "mask_note": "Row mask: rows 0,4,5 (body/spine/tail) FROZEN; rows 1,2,3 (front/back/lower legs) FREE (all 17 cols including I_RECUR)",
+  "sim_class": "WaypointSimulation"
+}
